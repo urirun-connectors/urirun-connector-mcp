@@ -36,3 +36,8 @@ The process speaks line-delimited JSON-RPC 2.0 over stdio and implements:
 - `initialize`
 - `tools/list`
 - `tools/call`
+
+## Documentation and Standards
+
+- [Documentation index](docs/README.md)
+- [Error catalog](errors/README.md)
